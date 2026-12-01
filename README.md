@@ -13,6 +13,7 @@
 <p align="center"> 
 AI Technical Lead with 6 years of diverse experience across multiple domains, currently working as an AI Tech Lead at <strong>CODE81 (Ghobash Group)</strong>. I am passionate about leveraging AI and ML technologies to solve real-world problems and build scalable data-driven solutions.
 </p>
+
 - ⚡ Creating **agentic solutions** in HR, Finance, and many other industries using **langGraph and LLM models**
 - 🌱 Currently expanding my expertise in **Data Engineering**, **Power BI**, and **Cloud Technologies**
 - 👯 Open to collaborating on exciting **NLP and AI projects**
