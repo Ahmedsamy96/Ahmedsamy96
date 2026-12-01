@@ -11,9 +11,9 @@
 
 <h2 align="center">🚀 About Me</h2>
 <p align="center"> 
-  I'm an experienced Data Scientist with 4+ years of diverse experience across multiple domains, currently working as a Senior Data Scientist at <strong>CODE81 (Ghobash Group)</strong>. I am passionate about leveraging AI and ML technologies to solve real-world problems and build scalable data-driven solutions.
+AI Technical Lead with 6 years of diverse experience across multiple domains, currently working as an AI Tech Lead at <strong>CODE81 (Ghobash Group)</strong>. I am passionate about leveraging AI and ML technologies to solve real-world problems and build scalable data-driven solutions.
 </p>
-
+- ⚡ Creating **agentic solutions** in HR, Finance, and many other industries using **langGraph and LLM models**
 - 🌱 Currently expanding my expertise in **Data Engineering**, **Power BI**, and **Cloud Technologies**
 - 👯 Open to collaborating on exciting **NLP and AI projects**
 - 📝 I regularly share insights on [LinkedIn](https://www.linkedin.com/in/ahmed-samy-695398124/)
