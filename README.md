@@ -1,5 +1,5 @@
 <h1 align="center">Hello, I'm <span style="color: #4CAF50;">Ahmed Samy</span> 👋</h1>
-<h3 align="center">Senior Data Scientist | AI Enthusiast | Educator</h3>
+<h3 align="center">AI Technical Lead | AI Educator</h3>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=ahmedsamy96&label=Profile%20views&color=brightgreen&style=flat" alt="Profile Views" />
